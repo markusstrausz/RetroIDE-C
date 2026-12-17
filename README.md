@@ -4,6 +4,8 @@ Eigenstaendige C-Version der RetroIDE fuer Windows im Stil von **Borland C++ 2.0
 (Turbo Vision). Die Oberflaeche verwendet PDCurses (`WinGUI` mit UTF-8-Rahmen,
 Mausbedienung, roten Menue-Hotkeys, gruenen Auswahlbalken und Dialogschatten).
 
+> Erstellt mit Unterstützung der KI **Antigravity** (Google DeepMind).
+
 ## Download
 
 Fertige Windows-x64-Version (`RetroIDE-C.exe` + `libpdcurses.dll`):  
