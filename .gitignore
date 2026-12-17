@@ -1,0 +1,8 @@
+build/
+.retroide-build/
+*.exe
+*.dll
+*.dll.a
+*.obj
+*.o
+*.pdb
