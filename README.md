@@ -4,6 +4,22 @@ Eigenstaendige C-Version der RetroIDE fuer Windows im Stil von **Borland C++ 2.0
 (Turbo Vision). Die Oberflaeche verwendet PDCurses (`WinGUI` mit UTF-8-Rahmen,
 Mausbedienung, roten Menue-Hotkeys, gruenen Auswahlbalken und Dialogschatten).
 
+## Download
+
+Fertige Windows-x64-Version (`RetroIDE-C.exe` + `libpdcurses.dll`):  
+[Releases (v1.0.0)](https://github.com/markusstrausz/RetroIDE-C/releases/tag/v1.0.0)
+
+## Screenshots
+
+### Arduino-Sketch & Direkt-Build (`avr-gcc` ohne Arduino CLI)
+![Arduino-Sketch mit Borland-C++-2.0-Farbschema und erfolgreichem Build](screenshots/editor-build.png)
+
+### Menueleiste & C-Syntax-Highlighting
+![Geoeffnetes Dropdown-Menue mit roten Hotkeys und gruenem Auswahlbalken](screenshots/menu-dropdown.png)
+
+### Klassischer Turbo-Vision-Dialog
+![About-Dialog mit weissem Doppelrahmen, schwarzem Schatten und gruenem OK-Button](screenshots/about-dialog.png)
+
 ## Voraussetzungen
 
 - Windows Terminal oder ein anderes interaktives Windows-Terminal
